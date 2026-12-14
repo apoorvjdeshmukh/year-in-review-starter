@@ -4,17 +4,29 @@ Prompt 1 works in any AI chat. Prompts 2 and 3 need a coding assistant that can 
 
 ## 1. Find your moments
 
-Adapted from the prompt in Handshake's "Create Your 2026 Year in Review" challenge.
+Inspired by Handshake's "Create Your 2026 Year in Review" challenge.
 
 ```text
-I'm planning my 2026 year in review. Ask me one question at a time.
-First help me choose whose story it is (mine, my family's, my team's or my
-friends') and whether it covers work, personal life or both. Start with ideas
-I already have. Then help me remember what I've missed: firsts, things I
-finished, things I learned, places I went, people I showed up for.
-When we have five to seven moments, list them so I can copy them. For each:
-a short title, the month, one sentence about why it mattered, and a number if
-I gave one. Use only what I told you. Don't build anything until I ask.
+Help me make my own "2026 Wrapped": wins and milestones I'm grateful for,
+from work, life or both.
+
+Interview me like a curious friend. One question per message, then wait.
+Begin with what I'm already proud of. When I stall, nudge me from a new angle:
+something I shipped, a first, a habit that stuck, a new place, a skill,
+someone I helped, a community I joined.
+
+For each thing I pick, find out why it still matters to me and whether
+there's a number behind it.
+
+Once we have 5 to 9, give me one copy-ready block, ordered by what matters
+most to me rather than by date. Each card gets:
+- a title of a few words
+- the month, or just 2026
+- why: one warm, professional line in my voice
+- a number and label, only if I gave one
+- a simple idea for the card art
+
+Never make up facts or numbers. No code until I say "build it".
 ```
 
 ## 2. Build it from this starter
