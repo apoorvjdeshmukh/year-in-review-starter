@@ -32,7 +32,8 @@
   :root, :root[data-theme] { --bg: #120C0B; --ink: #F5EDE8; --ink-2: #B3A29C; --ink-accent: var(--tint); }
 }
 
-html { scroll-behavior: smooth; overflow-x: hidden; }
+/* Scrolling jumps from one screen to the next. */
+html { scroll-behavior: smooth; overflow-x: hidden; scroll-snap-type: y mandatory; }
 
 body {
   font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -54,6 +55,8 @@ a { color: inherit; text-decoration: none; }
 }
 
 .screenful {
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
   min-height: 100vh;
   min-height: 100svh;
   display: flex;

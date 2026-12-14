@@ -44,6 +44,7 @@ how it behaves. Match my site's colours and fonts.
 - A title screen, one full screen per moment in my order, then a thank-you.
 - Each moment is a card: title and art in front; why it mattered and any
   number on the back.
+- Scrolling snaps one screen at a time. A card flips only when it's in the middle.
 - Flip by tap, right-to-left swipe or keyboard. Vertical swipes still scroll.
 - The flip is smooth, and the front never shows once the back is facing.
 - Month is small, at the bottom. The flip hint stays pinned to the bottom.

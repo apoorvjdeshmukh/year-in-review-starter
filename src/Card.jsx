@@ -71,15 +71,25 @@ export default function Card({ moment }) {
     turnTo(rest - 180, ease)
   }
 
+  // A card only flips in the middle of the screen. Elsewhere, a tap brings it there.
+  const isCentred = () => {
+    const box = ref.current.getBoundingClientRect()
+    // A card taller than the screen (phone held sideways) counts as long as it fills it.
+    const room = Math.max(0, box.height - window.innerHeight) / 2 + window.innerHeight * 0.15
+    return Math.abs(box.top + box.height / 2 - window.innerHeight / 2) < room
+  }
+
   const onClick = (event) => {
     // A mouse drag also ends in a click. Keyboard clicks have detail 0.
     if (swiped.current && event.detail !== 0) return
-    flip()
+    if (isCentred()) flip()
+    else ref.current.closest('section').scrollIntoView({ block: 'center', behavior: reducedMotion ? 'instant' : 'smooth' })
   }
 
   const onPointerDown = (event) => {
     if (!event.isPrimary || event.button !== 0) return
     swiped.current = false
+    if (!isCentred()) return
     swipe.current = { x: event.clientX, y: event.clientY, time: event.timeStamp, active: false }
   }
 

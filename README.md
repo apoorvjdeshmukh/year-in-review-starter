@@ -12,7 +12,8 @@ Turn your year into a page of flip cards. Work, personal life, or both.
 
 <img src="docs/flip.gif" width="300" align="right" alt="A card flipping and its number counting up">
 
-- Flips cards by tap, right-to-left swipe or keyboard
+- Snaps one moment at a time to the middle of the screen
+- Flips the centred card by tap, right-to-left swipe or keyboard
 - Counts numbers up when a card turns
 - Shows photos, app screenshots or emoji posters
 - Comes in four colour themes, with light and dark mode
