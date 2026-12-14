@@ -4,6 +4,8 @@ Turn your year into a page of flip cards. Work, personal life, or both.
 
 ![Sample cards](docs/preview.png)
 
+**Try the demo:** [apoorvjdeshmukh.github.io/year-in-review-starter](https://apoorvjdeshmukh.github.io/year-in-review-starter/), with sample moments.
+
 **See one in use:** [apoorvdeshmukh.netlify.app/2026](https://apoorvdeshmukh.netlify.app/2026). It has custom artwork. This starter uses your photos or emoji posters.
 
 ## What it does
