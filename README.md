@@ -90,6 +90,10 @@ Fonts: DM Sans, DM Mono and Source Serif 4 from [Google Fonts](https://fonts.goo
 - Phone photos can carry your location. Remove it first.
 - Git keeps deleted files in its history.
 
+## Created by [Apoorv Jain Deshmukh]
+
+- (https://apoorvdeshmukh.netlify.app)
+  
 ## License
 
 [MIT](LICENSE). Use it, change it, share it.
